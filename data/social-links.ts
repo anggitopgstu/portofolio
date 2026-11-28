@@ -2,7 +2,7 @@ export const contactConfig = {
   email: "anggitopgstu@gmail.com", // Ganti dengan email asli Anda
   whatsappNumber: "6285186861921", // Format internasional tanpa +, spasi, atau strip
   whatsappDisplay: "+62 851-8686-1921",
-  linkedinUrl: "https://linkedin.com/in/anggito-pangestu", // Ganti dengan URL LinkedIn Anda
+  linkedinUrl: "https://www.linkedin.com/in/anggito-pangestu-a22a8b38b", // Ganti dengan URL LinkedIn Anda
   linkedinDisplay: "Anggito Pangestu",
   instagramUrl: "https://instagram.com/anggiiit", // Ganti dengan URL Instagram Anda
   instagramDisplay: "@アンギ",
