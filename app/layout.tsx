@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Press_Start_2P, Space_Mono, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import CustomCursor from "@/components/CustomCursor";
+import WelcomeLoader from "@/components/WelcomeLoader";
 
 const pressStart = Press_Start_2P({
   weight: "400",
@@ -41,6 +42,7 @@ export default function RootLayout({
       className={`${pressStart.variable} ${spaceMono.variable} ${jetbrainsMono.variable}`}
     >
       <body className="font-sans bg-navy-950 text-slate-100 antialiased selection:bg-neon-cyan selection:text-navy-950">
+        <WelcomeLoader /> 
         {children}
       </body>
     </html>
