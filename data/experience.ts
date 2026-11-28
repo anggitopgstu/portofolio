@@ -12,7 +12,7 @@ export const experiences: ExperienceItem[] = [
   {
     id: "exp-1",
     company: "PT ASTRA INTERNATIONAL TBK",
-    position: "MEKANIK BENGKEL(MAGANG)",
+    position: "MEKANIK BENGKEL (MAGANG)",
     period: "[JANUARI 2017 – FEBRUARI 2017]",
     description:
       "Melaksanakan praktik kerja lapangan sebagai teknisi pemeliharaan dan perbaikan kendaraan sesuai standar operasional perusahaan (SOP), dengan fokus pada ketelitian analisis kerusakan dan efisiensi kerja tim.",
