@@ -1,6 +1,6 @@
 export const profileData = {
   name: "Anggito Pangestu",
-  role: "Front-end developer & AI Content Creator Editing",
+  role: "Front-End Developer, AI Creator & Video Editor",
   status: "Available for Opportunities",
   tagline: "Crafting Interactive Web Experiences, One Pixel at a Time.",
   shortDescription:
