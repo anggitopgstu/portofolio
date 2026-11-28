@@ -117,7 +117,11 @@ export default function About() {
               {/* Terminal Snippet */}
               <div className="w-full mt-4 bg-navy-950 p-3 border border-navy-700 font-mono text-xs text-slate-300 space-y-1">
                 <p className="text-neon-cyan">$ whoami</p>
-                <p>&gt; Anggito Pangestu — Web Dev &amp; AI Creator</p>
+                <p>&gt; Anggito Pangestu</p>
+                <p className="text-neon-purple">role --list</p>
+                <p>&gt; Front-End Dev</p>
+                <p>&gt; AI Creator</p>
+                <p>&gt; Video Editor</p>
                 <p className="text-neon-purple">$ status --mission</p>
                 <p>&gt; Turning ideas into interactive digital reality.</p>
               </div>
